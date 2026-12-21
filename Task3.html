@@ -1,55 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
+
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form</title>
+<title>Student Form</title>
 </head>
 <body>
-    <h1>Fill the form below</h1>
-    <form action="">
-    <table><tr>
-        <td><label>Name</label></td>
-        <td><input type="text" name="" id=""></td>
-        
-    </tr>
-    <tr>
-        <td><label>password</label></td>
-        <td><input type="password" name="" id=""></td>
-    </tr>
-    <tr>
-        <td rowspan="5"><label>Feedback</label></td>
-        <td><textarea name="" id=""></textarea></td>
 
-    </tr>
-    <tr>
-        <td><label>Gender</label></td>
-        <td><input type="radio" name="" id=""></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-    </tr></table>
-    </form>
+<form>
+<table border="2" align="center" >
+
+<tr>
+<th colspan="2">Fill the form below</th>
+</tr>
+
+<tr>
+<td>Name</td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Password</td>
+<td><input type="password"></td>
+</tr>
+
+<tr>
+<td>Feedback</td>
+<td><textarea rows="7" cols="30"></textarea></td>
+</tr>
+
+<tr>
+<td>Gender</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</td>
+</tr>
+
+<tr>
+<td>Subject</td>
+<td>
+<input type="checkbox"> Web
+<input type="checkbox"> Math
+<input type="checkbox"> Graphics
+<input type="checkbox"> English
+</td>
+</tr>
+
+<tr>
+<td></td>
+<td>
+<input type="reset" value="Reset All">
+<input type="submit" value="Submit Above Details">
+</td>
+</tr>
+
+</table>
+</form>
+
 </body>
 </html>
