@@ -1,0 +1,90 @@
+
+div {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+}
+
+.case1 {
+    border-top: 2px solid red;
+    border-right: 2px solid yellow;
+    border-bottom: 2px solid green;
+    border-left: 2px solid blue;
+    border-radius: 20px;
+}
+
+.case2 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-radius: 20px;
+}
+
+.case3 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-radius: 30px;
+}
+
+.case4 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-radius: 40px;
+}
+
+.case5 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-top-right-radius: 70px;
+}
+
+.case6 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 7px solid green;
+    border-left: 12px solid blue;
+    border-top-right-radius: 70px;
+    border-bottom-left-radius: 80px;
+}
+
+.case7 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-radius: 120px;
+}
+
+.case8 {
+    border-top: 5px solid red;
+    border-right: 5px solid yellow;
+    border-bottom: 5px solid green;
+    border-left: 5px solid blue;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+}
+
+.case9 {
+    border-top: 20px solid red;
+    border-right: 20px solid yellow;
+    border-bottom: 20px solid green;
+    border-left: 20px solid blue;
+    border-radius: 20px;
+}
+
+.case10 {
+    border-top: 40px solid red;
+    border-right: 40px solid yellow;
+    border-bottom: 40px solid green;
+    border-left: 40px solid blue;
+    border-radius: 30px;
+}
