@@ -1,0 +1,62 @@
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 40px;
+    border-radius: 300px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+}
+
+.developer {
+    background-color: pink;
+    padding: 10px;
+    width: 80px;
+}
+
+.designer {
+    background-color: lightblue;
+    padding: 10px;
+    width: 80px;
+}
+
+.editor {
+    background-color: lightgreen;
+    padding: 10px;
+    width: 80px;
+}
+
+.card h3 {
+    font-size: 20px;
+}
+
+.card a {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+
+h1 {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
