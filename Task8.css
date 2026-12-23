@@ -1,7 +1,9 @@
-.div{
+.circle {
     height: 400px;
     width: 400px;
-    border:20px;
-    border: radius 2px;
-    background-color: black; 
+    border: 1px solid black;
+    border-radius: 50%;
+    background: conic-gradient( red 0deg 45deg, green 45deg 90deg, blue 90deg 135deg,  orange 135deg 180deg, yellow 180deg 225deg, black 225deg 270deg, pink 270deg 315deg, cyan 315deg 360deg
+    );
 }
+

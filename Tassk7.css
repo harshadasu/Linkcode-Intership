@@ -2,26 +2,24 @@
 .box {
     height: 400px;
     width: 400px;
-    border: 2px solid rgb(246, 240, 240);
-    border-radius: 50px;
+    border: 2px solid white;
+    background-image: linear-gradient(45deg, yellow,orange,red,purple,blue);
+    border-radius: 80px;
     margin: 20px;
-    background-image:linear-gradient(40deg,yellow,orange,red,purple,blue
-    );
 }
 
 .camera {
-    height: 250px;
+    height: 260px;
     width: 260px;
-    border: 10px solid rgb(246, 240, 240);
-    border-radius: 50px;
-    margin: 50px;
-    position: relative;
+    border: 20px solid white;
+    border-radius: 60px;
+    margin: 48px;
 }
 
 .circle {
     height: 120px;
-    width: 130px;
-    border: 10px solid rgb(247, 242, 242);
+    width: 120px;
+    border: 18px solid white;
     border-radius: 50%;
     margin: 50px;
 }
@@ -29,10 +27,9 @@
 .dot {
     height: 30px;
     width: 30px;
+    border: 2px solid white;
     background-color: white;
-    border: 2px solid rgb( 255 255 255);
     border-radius: 50%;
-    position: absolute;
-    top: 25px;
-    right: 25px;
+    margin-left: 190px;
+    margin-top: -210px;
 }
